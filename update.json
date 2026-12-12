@@ -1,1 +1,1 @@
-{"versionCode": 15, "versionName": "2.4", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v2.4.apk", "sha256": "3c44c5dcb5b2053b76e2b3544b74ad9b923fced205086c7a895294b019bce035", "notes": "打开无障碍通用页；去掉音量键双键功能，避免触发朗读。"}
+{"versionCode": 16, "versionName": "2.5", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v2.5.apk", "sha256": "f33c4c7ee6285ef2ad7e44db28af5ba4a489702884360af00f5396c89797e277", "notes": "服务心跳诊断：App里能看到服务是否在运行。"}
