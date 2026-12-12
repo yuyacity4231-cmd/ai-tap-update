@@ -1,1 +1,1 @@
-{"versionCode": 22, "versionName": "3.1", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v3.1.apk", "sha256": "b3a1524f7402fe8706cb5bd2c8168b6ae1aee2ffe17643dd5bf54b3190d2e693", "notes": "参考更新页：当前版本显示、自动检查更新开关、下载进度百分比。"}
+{"versionCode": 23, "versionName": "3.2", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v3.2.apk", "sha256": "b4930c14c015f866c528c52517052b77952dccef2502b22114f983b5c54478d6", "notes": "GitHub直连更新：旧版内直接下载新版，直连失败自动走代理加速。"}
