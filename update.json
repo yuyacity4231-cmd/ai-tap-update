@@ -1,1 +1,1 @@
-{"versionCode": 55, "versionName": "6.4", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v6.4.apk", "sha256": "da3f39bd05068274d2a2137bb59513c6599b88a9eeafe876cad6655945ec9879", "notes": "修输入法误判：键盘没弹出来时不暂停点击。"}
+{"versionCode": 56, "versionName": "6.5", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v6.5.apk", "sha256": "1461b66fb98dc9cc56e8a60cbcb8768d331276aab5008e93de143d651f8ba96f", "notes": "每秒主动扫描，第二次弹窗也能自动点。"}
