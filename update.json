@@ -1,1 +1,1 @@
-{"versionCode": 28, "versionName": "3.7", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v3.7.apk", "sha256": "70c8dfcb2987f59b35eca20d56804294cb6d5371e122a21b88ce314556357280", "notes": "修复旧版查不到新版：更新源换jsdelivr/gh-proxy，不吃缓存。"}
+{"versionCode": 29, "versionName": "3.8", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v3.8.apk", "sha256": "18ebafc332dfadd58b81ed1293ebbbb35e7e007f3956077e326a4d790acf2881", "notes": "测试新版提示：你在旧版里应该能看到这个弹窗。"}
