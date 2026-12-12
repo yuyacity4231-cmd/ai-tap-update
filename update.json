@@ -1,1 +1,1 @@
-{"versionCode": 75, "versionName": "8.4", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v8.4.apk", "sha256": "5249f63d7037d3f50904a32518cb898c5ef802663e8f6d8fe1c5df3fba41a250", "notes": "摸屏暂停缩到1.5秒，应用内不连点。"}
+{"versionCode": 76, "versionName": "8.5", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v8.5.apk", "sha256": "614f79578dfb9e6e0281fcae9abcab082e2ee849a46c0f07607ee97d79d8f4bc", "notes": "修连点被自己点击事件暂停的问题。"}
