@@ -1,1 +1,1 @@
-{"versionCode": 54, "versionName": "6.3", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v6.3.apk", "sha256": "5f3f81b1c6d1718dda7fa58d230afc3f3b5806bfd399d0f1c9975eb6a6331fcf", "notes": "补上手势权限，广告跳过手势点击才真正生效。"}
+{"versionCode": 55, "versionName": "6.4", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v6.4.apk", "sha256": "da3f39bd05068274d2a2137bb59513c6599b88a9eeafe876cad6655945ec9879", "notes": "修输入法误判：键盘没弹出来时不暂停点击。"}
