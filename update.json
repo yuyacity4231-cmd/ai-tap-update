@@ -1,1 +1,1 @@
-{"versionCode": 46, "versionName": "5.5", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v5.5.apk", "sha256": "096d091065dbbacb36f6142b7d33a009cc9faf5046e167da224668a2a846f726", "notes": "修多选卡：勾完不再被单点逻辑点掉，只剩1个没勾也勾完提交，全勾直接提交；多选补安全线检查"}
+{"versionCode": 47, "versionName": "5.6", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v5.6.apk", "sha256": "223e92604f834526880274138cdc809526dce00e1e8cbd830b1b1bf6e6b4aa5e", "notes": "新增自定义跳过词：按钮附近出现就跳过不点。"}
