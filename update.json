@@ -1,1 +1,1 @@
-{"versionCode": 120, "versionName": "10.29", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v10.29.apk", "sha256": "fd6df8962fb2a6de1480bf05ed85e81c297b77ed64c84f7115c6caa86db35da9", "notes": "教学存档修复：防误判完成、回放逐步走。"}
+{"versionCode": 121, "versionName": "10.30", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ai-tap-update/main/AI_Tap_v10.30.apk", "sha256": "c2eda0a3fcdf283f04542bc33c9584d9ad9e632a97b2a292ca276b0f636a6ec1", "notes": "修复多选卡只点提交不勾选项：认任意文字选项（可勾选节点/☐/未选中），逐个勾选每步复查，勾不上停手不空提交"}
